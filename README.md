@@ -30,3 +30,7 @@ I am a full-stack product engineer focused on building fast, reliable web applic
 
 * **[whatnow](https://whatnow-navy.vercel.app/)**
   A free emergency guide that gives you calm, step-by-step checklists when a sudden crisis hits — like job loss, eviction, or a serious diagnosis.
+
+  ---
+  
+📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/jayesh-jadhav-599442350/)
