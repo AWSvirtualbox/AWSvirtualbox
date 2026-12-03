@@ -33,4 +33,4 @@ I am a full-stack product engineer focused on building fast, reliable web applic
 
   ---
   
-📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/jayesh-jadhav-599442350/)
+📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/jayesh-sampat-jadhav-599442350/)
