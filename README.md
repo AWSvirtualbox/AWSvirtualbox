@@ -1,4 +1,4 @@
-### Hi, I'm Jayesh 👋
+### Hi, I'm Jayesh Sampat Jadhav 👋
 
 I am a full-stack product engineer focused on building fast, reliable web applications and data-driven tools. I specialize in turning practical ideas into production-ready software with clean UI and minimal overhead.
 
