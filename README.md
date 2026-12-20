@@ -28,6 +28,9 @@ I am a full-stack product engineer focused on building fast, reliable web applic
 * **[SIMULAB DC-TWIN](https://simulab-2026.vercel.app/)**
   An interactive web-based virtual lab simulation for DC shunt motor testing.
 
+  * **[ExamPrompt](https://exam-prompt-gen.vercel.app/)**
+  A client-side, mobile-first study prompt builder that compiles structured, anti-hallucination exam prompts with progressive modes, multi-source rules, and local JSON backups.
+
 * **[whatnow](https://whatnow-navy.vercel.app/)**
   A free emergency guide that gives you calm, step-by-step checklists when a sudden crisis hits — like job loss, eviction, or a serious diagnosis.
 
