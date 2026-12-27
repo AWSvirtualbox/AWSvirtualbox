@@ -8,6 +8,9 @@ I am a full-stack product engineer focused on building fast, reliable web applic
 
 ### 🚀 Featured Projects
 
+* **[BriefReady](https://briefready-three-pied.vercel.app/)**
+  An AI client-brief auditor that turns messy WhatsApp/email messages into clear project scope, featuring dual-pass verification, deterministic guardrails, multi-turn scope-creep diffs, English/Hinglish follow-up drafts, and zero-backend URL sharing.
+
 * **[Orbit](https://orbit-rho-three-16.vercel.app/)**
   A mobile-first academic and attendance planner featuring an interactive lockable timetable, safe-bunk forecasting, subject-linked task tracking, and offline-first JSON and Google Drive backups.
   
