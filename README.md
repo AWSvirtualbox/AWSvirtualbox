@@ -23,5 +23,4 @@ I am a full-stack product engineer focused on building fast, reliable web applic
 * **[tactrit](https://tactrit.vercel.app/)**
   A real-time nutritional tracker for daily macros, vitamins, and minerals with dynamic weight-based calculations and deficiency gap allowances.
 
----
   
