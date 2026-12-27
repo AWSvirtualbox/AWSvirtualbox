@@ -8,6 +8,9 @@ I am a full-stack product engineer focused on building fast, reliable web applic
 
 ### 🚀 Featured Projects
 
+* **[Orbit](https://orbit-rho-three-16.vercel.app/)**
+  A mobile-first academic and attendance planner featuring an interactive lockable timetable, safe-bunk forecasting, subject-linked task tracking, and offline-first JSON and Google Drive backups.
+  
 * **[RevLoop](https://revloop-eosin.vercel.app/)**
   A mobile-first spaced-repetition revision PWA featuring nested folders, customizable review intervals, and a priority queue for long-term retention.
 
@@ -16,10 +19,6 @@ I am a full-stack product engineer focused on building fast, reliable web applic
   
 * **[tactrit](https://tactrit.vercel.app/)**
   A real-time nutritional tracker for daily macros, vitamins, and minerals with dynamic weight-based calculations and deficiency gap allowances.
-
-* **[BunkMaster](https://bunk-master-snowy.vercel.app/)**
-  An academic planner to calculate safe bunks, track subject-wise attendance, and forecast exact class requirements to hit attendance goals.
-
 
 ---
 
@@ -36,4 +35,3 @@ I am a full-stack product engineer focused on building fast, reliable web applic
 
 ---
   
-📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/jayesh-sampat-jadhav-599442350/)
